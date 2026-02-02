@@ -1,14 +1,14 @@
+import { Link } from "react-router-dom";
 import CartWidget from "./CartWidget";
 
 const NavBar = () => {
   return (
     <nav style={styles.nav}>
-      <h2 style={styles.logo}>MagicStore</h2>
+      <Link to="/" style={styles.logo}>MagicStore</Link>
 
       <ul style={styles.links}>
-        <li>Inicio</li>
-        <li>Productos</li>
-        <li>Contacto</li>
+        <li><Link to="/category/boosters">Boosters</Link></li>
+        <li><Link to="/category/commander">Commander</Link></li>
       </ul>
 
       <CartWidget />
@@ -20,20 +20,19 @@ const styles = {
   nav: {
     display: "flex",
     justifyContent: "space-between",
-    alignItems: "center",
-    padding: "15px 30px",
+    padding: "20px",
     backgroundColor: "#222",
     color: "#fff",
   },
   logo: {
-    margin: 0,
+    color: "#fff",
+    textDecoration: "none",
+    fontWeight: "bold",
   },
   links: {
     listStyle: "none",
     display: "flex",
     gap: "20px",
-    margin: 0,
-    padding: 0,
   },
 };
 
